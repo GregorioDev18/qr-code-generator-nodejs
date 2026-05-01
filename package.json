@@ -1,0 +1,16 @@
+{
+  "dependencies": {
+    "inquirer": "^9.3.8",
+    "qr-image": "^3.2.0"
+  },
+  "name": "qr-code-generator-nodejs",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "João Vitor Gregorio",
+  "license": "ISC",
+  "description": "A Node.js CLI application that generates QR codes from user-provided URLs and saves them as image and text files. / Uma aplicação CLI em Node.js que gera QR codes a partir de URLs fornecidas pelo usuário e os salva como arquivos de imagem e texto."
+}
