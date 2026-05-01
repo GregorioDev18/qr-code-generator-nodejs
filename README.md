@@ -1,2 +1,4 @@
 # qr-code-generator-nodejs
-A Node.js CLI application that generates QR codes from user-provided URLs, saving them as PNG images and text files. Uma aplicação de linha de comando em Node.js que gera QR codes a partir de URLs fornecidas pelo usuário, salvando-os como imagens PNG e arquivos de texto.
+This project is a simple and efficient CLI tool built with Node.js that allows users to generate QR codes from any URL input. The application uses interactive prompts to collect user data, generates a QR code image, and saves both the image and the original URL locally. It demonstrates practical concepts such as file handling, stream processing, and user interaction in a command-line environment.
+
+Este projeto é uma ferramenta CLI simples e eficiente desenvolvida em Node.js que permite gerar QR codes a partir de qualquer URL. A aplicação utiliza prompts interativos para coletar dados do usuário, gera uma imagem do QR code e salva tanto a imagem quanto a URL original localmente. O projeto demonstra conceitos práticos como manipulação de arquivos, processamento de streams e interação via linha de comando.
